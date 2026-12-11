@@ -1,4 +1,4 @@
-baseline_id,task_scope,split,entity_type,tp,fp,fn,precision,recall,f1
+﻿baseline_id,task_scope,split,entity_type,tp,fp,fn,precision,recall,f1
 C1_char_1_3gram_crf,end_to_end_char_span_detection,dev,AGE,495,37,64,0.9304511278195489,0.8855098389982111,0.9074243813015582
 C1_char_1_3gram_crf,end_to_end_char_span_detection,dev,DURATION,318,86,126,0.7871287128712872,0.7162162162162162,0.75
 C1_char_1_3gram_crf,end_to_end_char_span_detection,dev,REL_TIME,1950,52,87,0.974025974025974,0.9572901325478645,0.9655855409754891

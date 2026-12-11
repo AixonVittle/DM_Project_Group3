@@ -1,4 +1,4 @@
-baseline_id,task_scope,split,entity_type,tp,fp,fn,precision,recall,f1
+﻿baseline_id,task_scope,split,entity_type,tp,fp,fn,precision,recall,f1
 C2_single_stage,end_to_end_char_span_detection,dev,AGE,526,31,33,0.9443447037701975,0.9409660107334525,0.942652329749104
 C2_single_stage,end_to_end_char_span_detection,dev,DURATION,373,45,71,0.8923444976076556,0.8400900900900901,0.8654292343387472
 C2_single_stage,end_to_end_char_span_detection,dev,REL_TIME,2011,24,26,0.9882063882063882,0.9872361315660285,0.9877210216110018

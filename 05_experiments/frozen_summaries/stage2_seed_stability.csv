@@ -1,4 +1,4 @@
-model_family,model_label,metric_id,metric_label,seeds,count,mean,std_sample,min,max
+﻿model_family,model_label,metric_id,metric_label,seeds,count,mean,std_sample,min,max
 C2,bert-base-chinese full fine-tune,strict_f1,Strict Span F1,"1,2,42",3.0,0.9628266047408204,0.001400226988113988,0.9612931929408275,0.9640372946573924
 C2,bert-base-chinese full fine-tune,boundary_f1,Boundary F1,"1,2,42",3.0,0.9678610866068933,0.002390293990405455,0.9651490434524692,0.9696610922006808
 C2,bert-base-chinese full fine-tune,macro_f1,Typed Span Macro-F1,"1,2,42",3.0,0.9437185345971896,0.0036510697558099865,0.940708767404882,0.9477800344038592

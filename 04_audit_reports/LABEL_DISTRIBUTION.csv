@@ -1,4 +1,4 @@
-split,entity_type,span_count,share_of_spans
+﻿split,entity_type,span_count,share_of_spans
 train,AGE,1891,0.177625
 train,DURATION,1255,0.117885
 train,REL_TIME,6192,0.581627

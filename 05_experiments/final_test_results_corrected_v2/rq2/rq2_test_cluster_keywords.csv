@@ -1,4 +1,4 @@
-representation_id,cluster_id,cluster_size,dominant_entity_type,dominant_entity_share,category_error_count,category_error_rate,top_confusion,top_confusion_count,top_keywords
+﻿representation_id,cluster_id,cluster_size,dominant_entity_type,dominant_entity_share,category_error_count,category_error_rate,top_confusion,top_confusion_count,top_keywords
 T1_tfidf_svd,0,471,REL_TIME,0.8195329087048833,5,0.010615711252653927,REL_TIME_DURATION,2,"敢用 | 敢用力 | 大不出 | 大不出来 | 散还 | 散还要 | 散还要继 | 午吃了第 | 午大便 | 午大便都 | 午好, | 午好,昨"
 T1_tfidf_svd,1,400,REL_TIME,0.77,1,0.0025,AGE_DURATION,1,"是不是急 | 鼻涕多长 | 越多了  | 发热不 | 发烧精神 | 发烧精 | 跟昨天吃 | 特别烧, | 特别烧 | 是37 | 是今天下 |  不用谢"
 T1_tfidf_svd,2,617,REL_TIME,0.7487844408427877,4,0.006482982171799027,AGE_DURATION,2, 10天 | 个我 | 个换 | 个换自 | 个换自然 | 个支 | 个支原 | 和二 | 和二氧 | 和二氧丙 | 和他 | 和他一

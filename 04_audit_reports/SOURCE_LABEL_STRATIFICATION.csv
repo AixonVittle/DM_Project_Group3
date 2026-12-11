@@ -1,4 +1,4 @@
-split,dataset_source,records,records_with_spans,spans,characters
+﻿split,dataset_source,records,records_with_spans,spans,characters
 train,IMCS21,30327,5604,6942,365273
 train,ReMeDi,9898,2266,3704,146563
 dev,IMCS21,10666,1971,2456,128004
